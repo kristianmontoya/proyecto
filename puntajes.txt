@@ -1,0 +1,10 @@
+2026-11-21 21:28 | Jugador: kris | Puntaje: 100 | Nivel: 2 | Estado: GANO
+2026-11-21 21:31 | Jugador: kris | Puntaje: 30 | Nivel: 1 | Estado: PERDIO
+2026-11-21 21:34 | Jugador: kris | Puntaje: 100 | Nivel: 2 | Estado: GANO
+2026-11-21 21:42 | Jugador: kris | Puntaje: 100 | Nivel: 2 | Estado: GANO
+2026-11-21 22:00 | Jugador: kris | Puntaje: 28 | Nivel: 1 | Estado: PERDIO
+2026-11-21 22:01 | Jugador: kkk | Puntaje: 26 | Nivel: 1 | Estado: PERDIO
+2026-11-21 22:05 | Jugador: kkk | Puntaje: 28 | Nivel: 1 | Estado: PERDIO
+2026-11-21 22:07 | Jugador: kris | Puntaje: 60 | Nivel: 2 | Estado: PERDIO
+2026-11-23 18:00 | Jugador: kkk | Puntaje: 6 | Nivel: 1 | Estado: PERDIO
+2026-11-23 18:01 | Jugador: kkk | Puntaje: 100 | Nivel: 2 | Estado: GANO
